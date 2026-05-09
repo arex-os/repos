@@ -1,0 +1,4 @@
+Name: incoming
+IncomingDir: incoming
+TempDir: tmp
+Allow: arexos arexos-testing

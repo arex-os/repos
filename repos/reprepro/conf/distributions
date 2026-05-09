@@ -1,0 +1,17 @@
+Origin: Arex OS
+Label: Arex OS
+Suite: stable
+Codename: arexos
+Architectures: amd64
+Components: main
+Description: Arex OS Stable Repository
+SignWith: yes
+
+Origin: Arex OS
+Label: Arex OS
+Suite: testing
+Codename: arexos-testing
+Architectures: amd64
+Components: main
+Description: Arex OS Testing Repository
+SignWith: yes
